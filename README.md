@@ -12,7 +12,6 @@ I am a cybersecurity and networking graduate building practical skills through s
 | --- | --- | --- |
 | [SOC Home Lab](https://github.com/yveszamor21/cyber-labs-portfolio) | Ubuntu 24.04 VM, SSH authentication log review, Python alerting for suspicious login activity, and incident documentation | Lab screenshots and investigation notes **being organized** |
 | [Cyber Labs Portfolio](https://github.com/yveszamor21/cyber-labs-portfolio) | DNS security, network traffic analysis, and monitoring exercises | [Repository](https://github.com/yveszamor21/cyber-labs-portfolio) |
-| [Python Vulnerability Scanner](https://github.com/yveszamor21/python-vuln-scanner) | Security-focused Python development | [Source code](https://github.com/yveszamor21/python-vuln-scanner) |
 | [Malware Detection ML](https://github.com/yveszamor21/MALWARE-DETECTION-ML) | Exploration of machine learning for malware detection | [Source code](https://github.com/yveszamor21/MALWARE-DETECTION-ML) |
 
 ## SOC Home Lab — documentation roadmap
